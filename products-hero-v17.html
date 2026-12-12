@@ -24,7 +24,7 @@ h1{background:linear-gradient(180deg,#fff 35%,#C9C2E3);-webkit-background-clip:t
 .t.in{animation:wipe var(--dur,1.2s) cubic-bezier(.6,0,.2,1) var(--d,0ms) forwards}
 .t.leave{-webkit-mask-position:0 0;mask-position:0 0;opacity:0;transition:opacity .45s ease}
 @keyframes wipe{from{-webkit-mask-position:100% 0;mask-position:100% 0}to{-webkit-mask-position:0 0;mask-position:0 0}}
-.eye,h1,.sub,.feat{transition:opacity .45s ease}.gone{opacity:0}
+.eye,h1,.sub,.feat{transition:opacity .3s ease}.gone{opacity:0}
 .hw{position:relative;display:flex;justify-content:flex-start}
 .front{position:absolute;top:-6%;bottom:-6%;width:2px;left:-25%;opacity:0;pointer-events:none;background:linear-gradient(transparent,#447FE7 30%,#447FE7 70%,transparent);box-shadow:0 0 16px 3px rgba(68,127,231,.85),0 0 46px 10px rgba(40,78,150,.45)}
 .front.go{animation:frl 1.2s cubic-bezier(.6,0,.2,1) 150ms forwards,fro 1.2s linear 150ms forwards}
@@ -41,7 +41,7 @@ h1{background:linear-gradient(180deg,#fff 35%,#C9C2E3);-webkit-background-clip:t
 @keyframes fill{to{width:100%}}
 @media(max-aspect-ratio:11/10){.feat li:nth-child(n+6){display:none}.feat{align-self:center;max-width:min(92vw,46ch);text-align:left}.copy{left:0;right:0;width:auto;bottom:auto;align-items:center;justify-content:flex-start;text-align:center;padding:calc(90px + env(safe-area-inset-top,0px)) 20px 0}.hw{justify-content:center}h1{font-size:clamp(26px,6vw,40px)}.actions{width:100%;max-width:100%;flex-wrap:wrap;justify-content:center}.actions a{padding:12px 16px;font-size:13px}.steps{left:50%;transform:translateX(-50%);width:min(560px,90vw)}}
 .feat{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px;max-width:46ch;text-align:left;color:#C9C2E3;font-size:clamp(13px,1.05vw,15px);line-height:1.35}
-.feat li{display:flex;gap:12px;align-items:flex-start;opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease}
+.feat li{display:flex;gap:12px;align-items:flex-start;opacity:0;transform:translateY(8px);transition:opacity .35s ease,transform .35s ease}
 .feat li::before{content:"";flex:none;width:6px;height:6px;margin-top:.55em;border-radius:50%;background:#447FE7;box-shadow:0 0 10px rgba(68,127,231,.9)}
 .feat.show li{opacity:1;transform:none}
 .actions{pointer-events:auto;display:flex;flex-wrap:wrap;gap:12px;width:max-content;margin-top:18px}
@@ -180,14 +180,14 @@ const els=[eye,H,Sub,Ls];
 const tgt=['','',''];
 function setTxt(i){tgt[0]=ph[i].e;tgt[3]=ph[i].f;tgt[1]=ph[i].n;tgt[2]=ph[i].s}
 function dec(el,txt,delay,dur){const G='01<>/{}#%&*+=',t0=performance.now()+delay,k0=el._k=(el._k||0)+1;el.textContent='';(function f(now){if(el._k!==k0)return;const p=Math.min(1,Math.max(0,(now-t0)/dur));let o='';for(let k=0;k<txt.length;k++){const c=txt[k];o+=c===' '||k<p*txt.length?c:G[(Math.random()*G.length)|0]}el.textContent=p>0?o:'';if(p<1)requestAnimationFrame(f)})(performance.now())}
-function reveal(){els.forEach(e=>e.classList.remove('gone'));dec(eye,tgt[0],0,500);dec(H,tgt[1],100,650);dec(Sub,tgt[2],200,750);Ls.classList.remove('show');Ls.innerHTML=tgt[3].map((t,k)=>'<li style="transition-delay:'+(500+k*100)+'ms">'+t+'</li>').join('');void Ls.offsetWidth;Ls.classList.add('show')}
-function swap(i){els.forEach(e=>e.classList.add('gone'));setTimeout(()=>{setTxt(i);reveal()},300)}
+function reveal(){els.forEach(e=>e.classList.remove('gone'));dec(eye,tgt[0],0,300);dec(H,tgt[1],60,400);dec(Sub,tgt[2],120,450);Ls.classList.remove('show');Ls.innerHTML=tgt[3].map((t,k)=>'<li style="transition-delay:'+(250+k*60)+'ms">'+t+'</li>').join('');void Ls.offsetWidth;Ls.classList.add('show')}
+function swap(i){els.forEach(e=>e.classList.add('gone'));setTimeout(()=>{setTxt(i);reveal()},180)}
 function go(i){i=(i+ph.length)%ph.length;if(i===active)return;
   from.set(to);to.set(build[i]);geo.attributes.position.needsUpdate=geo.attributes.aTo.needsUpdate=true;P=0;if(i===0)W=1;
   pts.rotation.y=((pts.rotation.y%TAU)+TAU)%TAU;if(pts.rotation.y>Math.PI)pts.rotation.y-=TAU;active=i;
   swap(i)}
-function restart(){clearInterval(timer);if(!still)timer=setInterval(()=>go(active+1),8000)}
-restart();setTxt(0);setTimeout(reveal,300);
+function restart(){clearInterval(timer);if(!still)timer=setInterval(()=>go(active+1),4500)}
+restart();setTxt(0);setTimeout(reveal,150);
 addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
 function size(){PR=PR0*qf;U.uPx.value=PR;const w=Math.max(2,Math.round(cv.clientWidth*PR)),h=Math.max(2,Math.round(cv.clientHeight*PR));R.setSize(w,h,false);WW=w;WH=h;
   rS.setSize(w,h);rA.setSize(w>>1,h>>1);rB.setSize(w>>1,h>>1);rC.setSize(w>>2,h>>2);rD.setSize(w>>2,h>>2);comp.uniforms.uR.value.set(w,h);C.aspect=w/h;C.updateProjectionMatrix()}
@@ -195,7 +195,7 @@ addEventListener('resize',size);size();
 
 const clk=new THREE.Clock(),tv=new THREE.Vector3(),t1=new THREE.Color(),t2=new THREE.Color();
 function frame(){
-  const raw=clk.getDelta(),dt=Math.min(raw,.05);fc++;if(fc>120){avg+=(raw-avg)*.05;if(avg>.024&&qf>.6&&T-lq>2){qf=Math.max(.6,qf-.15);lq=T;size();avg=.016}}T+=dt*(still?.15:1);P=Math.min(1,P+dt/2.2);U.uP.value=P;U.uT.value=T;
+  const raw=clk.getDelta(),dt=Math.min(raw,.05);fc++;if(fc>120){avg+=(raw-avg)*.05;if(avg>.024&&qf>.6&&T-lq>2){qf=Math.max(.6,qf-.15);lq=T;size();avg=.016}}T+=dt*(still?.15:1);P=Math.min(1,P+dt/1.2);U.uP.value=P;U.uT.value=T;
   W*=Math.exp(-dt*1.1);U.uW.value=W;warp.visible=W>.02;
   const k=1-Math.exp(-dt*1.6),pr=ph[active],nar=C.aspect<1?1.6:1;
   swc+=(pr.sw-swc)*k;U.uA.value+=dt*swc*(still?.15:1);

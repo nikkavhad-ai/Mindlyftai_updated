@@ -384,3 +384,11 @@ button:has(.ml-vr-track-image){
   image-rendering:-webkit-optimize-contrast;
   background:#0E0B1D;
 }
+
+/* Team page CTA: "Build With MindLyft AI" label */
+.ml-build-pill{display:inline-flex;align-items:center;gap:10px;margin:0 auto 18px;padding:8px 18px;border-radius:999px;border:1px solid rgba(139,124,199,.45);background:linear-gradient(135deg,rgba(95,55,215,.22),rgba(68,127,231,.14));box-shadow:0 0 0 1px rgba(255,255,255,.04) inset,0 10px 34px -10px rgba(95,55,215,.75);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+@media (min-width:640px){.ml-build-pill{font-size:14px;padding:9px 22px}}
+.ml-build-dot{width:7px;height:7px;border-radius:999px;background:#8B7CC7;box-shadow:0 0 0 4px rgba(139,124,199,.22);animation:ml-build-pulse 2.4s ease-in-out infinite}
+@keyframes ml-build-pulse{50%{box-shadow:0 0 0 8px rgba(139,124,199,0)}}
+.ml-build-grad{background:linear-gradient(90deg,#B9A9FF,#6FA0FF);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+@media (prefers-reduced-motion:reduce){.ml-build-dot{animation:none}}
