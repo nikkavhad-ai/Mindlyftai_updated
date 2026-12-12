@@ -6,3 +6,9 @@
   @keyframes ml-home-sphere-in{from{transform:scale(.9);opacity:.35}to{transform:none;opacity:1}}
 }
 @media (prefers-reduced-motion:reduce){div.sticky>canvas[data-engine^="three.js"]{animation:none;transform:none}}
+
+/* Team page: the cylinder animation is placed on the right by its own code, so skip the global 12% shift */
+@media (min-width:768px){
+  .ml-team-page canvas[data-engine^="three.js"]{transform:none;animation:ml-home-sphere-in .65s cubic-bezier(.16,1,.3,1) both}
+}
+@media (prefers-reduced-motion:reduce){.ml-team-page canvas[data-engine^="three.js"]{animation:none;transform:none}}
