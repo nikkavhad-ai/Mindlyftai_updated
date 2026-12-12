@@ -9,7 +9,6 @@
 @media (min-width:640px){.mlrd-title{font-size:44px}}
 @media (min-width:1024px){.mlrd-title{font-size:52px}}
 .mlrd-grad{background:linear-gradient(90deg,#8B7CC7,#447FE7 55%,#C9C2E3);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.mlrd-rule{display:block;width:72px;height:3px;margin:20px auto 0;border-radius:3px;background:linear-gradient(90deg,#5F37D7,#447FE7);box-shadow:0 0 18px rgba(95,55,215,.7)}
 .mlrd-sub{margin:20px auto 0;max-width:36rem;font-size:15px;line-height:1.7;color:rgba(201,194,227,.82);text-wrap:balance}
 @media (min-width:640px){.mlrd-sub{font-size:16px}}
 .mlrd-sub strong{font-weight:600;color:#fff}
@@ -392,3 +391,22 @@ button:has(.ml-vr-track-image){
 @keyframes ml-build-pulse{50%{box-shadow:0 0 0 8px rgba(139,124,199,0)}}
 .ml-build-grad{background:linear-gradient(90deg,#B9A9FF,#6FA0FF);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 @media (prefers-reduced-motion:reduce){.ml-build-dot{animation:none}}
+
+/* Case study pages: "Execution Blueprint" / "More Case Studies" labels reuse the highlighted pill */
+.ml-case-pill{margin:0 0 14px}
+.ml-case-pill--mb2{margin-bottom:12px}
+
+/* Case study pages: centred "More Case Studies" header with button below */
+.ml-more-head{display:flex;flex-direction:column;align-items:center;gap:22px;margin:0 auto 40px;text-align:center}
+.ml-more-text{display:flex;flex-direction:column;align-items:center}
+.ml-more-head .ml-case-pill{margin:0 0 16px}
+.ml-more-title{position:relative;margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:26px;line-height:1.12;letter-spacing:-.025em;color:#fff;text-wrap:balance;text-shadow:0 10px 34px rgba(95,55,215,.35)}
+@media (min-width:640px){.ml-more-title{font-size:34px}}
+@media (min-width:1024px){.ml-more-title{font-size:40px}}
+.ml-more-grad{background:linear-gradient(90deg,#B9A9FF,#6FA0FF 60%,#7DD3FC);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.ml-more-btn{display:inline-flex;align-items:center;gap:10px;padding:12px 24px;border-radius:999px;border:1px solid rgba(125,211,252,.35);background:linear-gradient(135deg,rgba(95,55,215,.35),rgba(68,127,231,.3));box-shadow:0 10px 30px -10px rgba(68,127,231,.7);font-size:14px;font-weight:700;color:#fff;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.ml-more-btn:hover{transform:translateY(-2px);border-color:rgba(125,211,252,.7);box-shadow:0 14px 36px -10px rgba(68,127,231,.9)}
+.ml-more-btn:focus-visible{outline:2px solid #7DD3FC;outline-offset:3px}
+.ml-more-arrow{transition:transform .25s ease}
+.ml-more-btn:hover .ml-more-arrow{transform:translateX(4px)}
+@media (prefers-reduced-motion:reduce){.ml-more-btn,.ml-more-arrow{transition:none}.ml-more-btn:hover{transform:none}.ml-more-btn:hover .ml-more-arrow{transform:none}}
