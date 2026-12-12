@@ -1,0 +1,76 @@
+/* "Why MindLyft Delivery Is Different" + "Proven in the field" sections */
+.mlx-section{position:relative;padding:96px 0 104px;color:#fff;border-top:1px solid rgba(58,58,82,.8);overflow:hidden;isolation:isolate}
+.mlx-wrap{position:relative;max-width:80rem;margin:0 auto;padding:0 20px}
+@media (min-width:640px){.mlx-wrap{padding:0 32px}}
+.mlx-glow{position:absolute;z-index:-1;border-radius:999px;filter:blur(90px);pointer-events:none;opacity:.35}
+.mlx-glow--a{width:620px;height:340px;top:-80px;left:50%;transform:translateX(-50%);background:radial-gradient(circle,#5F37D7 0%,transparent 70%)}
+.mlx-glow--b{width:560px;height:320px;bottom:40px;right:-160px;background:radial-gradient(circle,#447FE7 0%,transparent 70%);opacity:.22}
+.mlx-block{max-width:68rem;margin:0 auto}
+
+/* headings */
+.mlx-head{margin-bottom:44px}
+.mlx-head--center{text-align:center;max-width:46rem;margin-left:auto;margin-right:auto}
+.mlx-head--split{display:grid;gap:18px;align-items:end}
+@media (min-width:1024px){.mlx-head--split{grid-template-columns:1.2fr .8fr;gap:48px}}
+.mlx-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;margin-bottom:18px;border:1px solid rgba(139,124,199,.32);border-radius:999px;background:rgba(255,255,255,.04);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#C9C2E3}
+.mlx-eyebrow-dot{width:6px;height:6px;border-radius:999px;background:#8B7CC7;box-shadow:0 0 0 4px rgba(139,124,199,.18)}
+.mlx-title{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-.03em;color:#fff;text-wrap:balance;margin:0}
+@media (min-width:640px){.mlx-title{font-size:38px}}
+@media (min-width:1024px){.mlx-title{font-size:44px}}
+.mlx-grad{background:linear-gradient(90deg,#8B7CC7,#447FE7 55%,#C9C2E3);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.mlx-sub{margin:16px 0 0;font-size:15px;line-height:1.7;color:rgba(201,194,227,.78)}
+.mlx-head--split .mlx-sub{margin:0}
+
+/* shared card */
+.mlx-card{position:relative;overflow:hidden;border-radius:22px;border:1px solid #293148;background:linear-gradient(150deg,#111a33 0%,#0b1024 55%,#090d1b 100%);box-shadow:0 18px 48px -30px rgba(0,0,0,.9);transition:transform .35s cubic-bezier(.16,1,.3,1),border-color .35s,box-shadow .35s}
+.mlx-card::before{content:"";position:absolute;inset:0 32px auto;height:1px;background:linear-gradient(90deg,transparent,rgba(201,194,227,.55),transparent);opacity:.35;transition:opacity .35s}
+.mlx-card::after{content:"";position:absolute;width:320px;height:320px;top:-160px;right:-120px;border-radius:999px;background:radial-gradient(circle,rgba(95,55,215,.38),transparent 70%);opacity:.45;transition:opacity .35s,transform .5s;pointer-events:none}
+.mlx-card:hover{transform:translateY(-6px);border-color:rgba(68,127,231,.7);box-shadow:0 30px 70px -32px rgba(68,127,231,.55)}
+.mlx-card:hover::before{opacity:1}
+.mlx-card:hover::after{opacity:1;transform:scale(1.15)}
+.mlx-card>*{position:relative;z-index:1}
+
+.mlx-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;color:#fff;background:linear-gradient(135deg,#5F37D7,#447FE7);box-shadow:0 10px 26px -10px rgba(95,55,215,.75),inset 0 1px 0 rgba(255,255,255,.25)}
+.mlx-icon svg{width:22px;height:22px}
+.mlx-icon--lg{width:56px;height:56px;border-radius:16px}
+.mlx-icon--lg svg{width:26px;height:26px}
+.mlx-card-title{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:700;font-size:19px;line-height:1.3;letter-spacing:-.01em;color:#fff;margin:22px 0 10px;transition:color .3s}
+.mlx-card:hover .mlx-card-title{color:#E4DFF7}
+.mlx-card-desc{font-size:14px;line-height:1.7;color:rgba(201,194,227,.8);margin:0}
+
+/* part 1: difference cards */
+.mlx-diff-grid{display:grid;gap:24px}
+@media (min-width:768px){.mlx-diff-grid{grid-template-columns:1fr 1fr}}
+.mlx-diff{padding:34px 30px 30px}
+@media (min-width:640px){.mlx-diff{padding:40px 38px 36px}}
+.mlx-diff .mlx-card-title{font-size:22px}
+.mlx-num{position:absolute!important;top:18px;right:26px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:64px;font-weight:600;line-height:1;letter-spacing:-.04em;background:linear-gradient(180deg,rgba(201,194,227,.22),rgba(201,194,227,0));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;pointer-events:none}
+.mlx-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:22px 0 0;padding:20px 0 0;border-top:1px dashed rgba(139,124,199,.25)}
+.mlx-chip{padding:6px 12px;border-radius:999px;border:1px solid rgba(139,124,199,.3);background:rgba(95,55,215,.1);font-size:12px;font-weight:500;color:#D9D3F0;transition:border-color .3s,background .3s}
+.mlx-card:hover .mlx-chip{border-color:rgba(68,127,231,.5);background:rgba(68,127,231,.12)}
+
+.mlx-divider{max-width:68rem;height:1px;margin:56px auto;background:linear-gradient(90deg,transparent,rgba(139,124,199,.45),rgba(68,127,231,.45),transparent)}
+
+@media (min-width:768px){.mlx-divider{margin:80px auto}}
+
+/* part 2: field cards */
+.mlx-field-grid{display:grid;gap:20px}
+@media (min-width:768px){.mlx-field-grid{grid-template-columns:repeat(3,1fr)}}
+.mlx-field{display:flex;flex-direction:column;padding:28px 26px 26px}
+.mlx-field::after{top:auto;bottom:-180px;right:auto;left:-140px;background:radial-gradient(circle,rgba(68,127,231,.3),transparent 70%)}
+.mlx-field-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mlx-tag{display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font-family:"JetBrains Mono",ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#C9C2E3}
+.mlx-tag-dot{width:6px;height:6px;border-radius:999px;background:#447FE7;box-shadow:0 0 0 0 rgba(68,127,231,.6);animation:mlx-pulse 2.4s ease-out infinite}
+@keyframes mlx-pulse{0%{box-shadow:0 0 0 0 rgba(68,127,231,.55)}70%{box-shadow:0 0 0 7px rgba(68,127,231,0)}100%{box-shadow:0 0 0 0 rgba(68,127,231,0)}}
+.mlx-field .mlx-card-title{font-size:18px;margin-top:22px}
+.mlx-checks{list-style:none;margin:20px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.07);display:grid;gap:10px;margin-top:auto}
+.mlx-field .mlx-card-desc{margin-bottom:20px}
+.mlx-checks li{display:flex;align-items:center;gap:10px;font-size:13px;color:#D9D3F0}
+.mlx-checks svg{width:16px;height:16px;flex-shrink:0;color:#8B7CC7;transition:color .3s}
+.mlx-card:hover .mlx-checks svg{color:#447FE7}
+
+@media (prefers-reduced-motion:reduce){
+  .mlx-card,.mlx-card::after{transition:none}
+  .mlx-card:hover{transform:none}
+  .mlx-tag-dot{animation:none}
+}
