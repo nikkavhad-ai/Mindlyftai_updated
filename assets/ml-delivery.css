@@ -14,9 +14,9 @@
 @media (min-width:1024px){.mlx-head--split{grid-template-columns:1.2fr .8fr;gap:48px}}
 .mlx-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;margin-bottom:18px;border:1px solid rgba(139,124,199,.32);border-radius:999px;background:rgba(255,255,255,.04);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#C9C2E3}
 .mlx-eyebrow-dot{width:6px;height:6px;border-radius:999px;background:#8B7CC7;box-shadow:0 0 0 4px rgba(139,124,199,.18)}
-.mlx-title{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-.03em;color:#fff;text-wrap:balance;margin:0}
-@media (min-width:640px){.mlx-title{font-size:38px}}
-@media (min-width:1024px){.mlx-title{font-size:44px}}
+.mlx-title{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:30px;line-height:1.15;letter-spacing:-.03em;color:#fff;text-wrap:balance;margin:0}
+@media (min-width:640px){.mlx-title{font-size:36px}}
+@media (min-width:1024px){.mlx-title{font-size:36px}}
 .mlx-grad{background:linear-gradient(90deg,#8B7CC7,#447FE7 55%,#C9C2E3);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .mlx-sub{margin:16px 0 0;font-size:15px;line-height:1.7;color:rgba(201,194,227,.78)}
 .mlx-head--split .mlx-sub{margin:0}

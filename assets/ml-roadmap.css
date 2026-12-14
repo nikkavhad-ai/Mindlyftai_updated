@@ -12,9 +12,9 @@
 @media (min-width:1024px){.mlr-head{margin-bottom:72px}}
 .mlr-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;margin-bottom:20px;border:1px solid rgba(139,124,199,.3);border-radius:999px;background:rgba(255,255,255,.05);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#C9C2E3}
 .mlr-eyebrow-dot{width:6px;height:6px;border-radius:999px;background:#8B7CC7;box-shadow:0 0 0 4px rgba(139,124,199,.18)}
-.mlr-title{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:32px;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
-@media (min-width:640px){.mlr-title{font-size:40px}}
-@media (min-width:1024px){.mlr-title{font-size:48px}}
+.mlr-title{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:30px;line-height:1.15;letter-spacing:-.03em;text-wrap:balance}
+@media (min-width:640px){.mlr-title{font-size:36px}}
+@media (min-width:1024px){.mlr-title{font-size:36px}}
 .mlr-grad{background:linear-gradient(90deg,#8B7CC7,#447FE7 55%,#C9C2E3);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .mlr-sub{margin:18px auto 0;max-width:38rem;font-size:15px;line-height:1.7;color:rgba(201,194,227,.8)}
 
@@ -72,3 +72,4 @@
   }
 }
 @media (prefers-reduced-motion:reduce){.mlr-img{transition:none}.mlr-step:hover .mlr-img{transform:none}}
+@media (min-width:640px){.ml-services-page .mlr-section{padding-top:32px}}
