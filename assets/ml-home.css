@@ -12,3 +12,17 @@
   .ml-team-page canvas[data-engine^="three.js"]{transform:none;animation:ml-home-sphere-in .65s cubic-bezier(.16,1,.3,1) both}
 }
 @media (prefers-reduced-motion:reduce){.ml-team-page canvas[data-engine^="three.js"]{animation:none;transform:none}}
+
+/* Collaboration form - live field validation */
+.ml-cform .ml-f-wrap{position:relative}
+.ml-cform input.ml-f-err,.ml-cform select.ml-f-err,.ml-cform textarea.ml-f-err{border-color:#e5484d!important;background-color:#fff8f8!important;box-shadow:0 0 0 4px rgba(229,72,77,.12)!important}
+.ml-cform input.ml-f-ok,.ml-cform select.ml-f-ok,.ml-cform textarea.ml-f-ok{border-color:#2fa46b!important}
+.ml-cform .ml-f-ok:focus{box-shadow:0 0 0 4px rgba(47,164,107,.12)!important}
+.ml-cform .ml-f-wrap input.ml-f-ok{padding-right:44px}
+.ml-cform .ml-f-tick{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:9999px;background:#2fa46b;color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;pointer-events:none;animation:mlFIn .18s ease-out}
+.ml-cform .ml-f-msg{display:flex;gap:6px;align-items:flex-start;margin-top:7px;font-size:12.5px;line-height:1.4;font-weight:500;color:#d92d20;animation:mlFIn .18s ease-out}
+.ml-cform .ml-f-msg::before{content:"!";flex:none;width:16px;height:16px;border-radius:9999px;background:#d92d20;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.ml-cform .ml-f-foot{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ml-cform .ml-f-count{margin-top:7px;font-size:12px;color:#98a0b2;white-space:nowrap}
+@keyframes mlFIn{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+.ml-cform .ml-f-tick{animation:none}

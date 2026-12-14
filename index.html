@@ -14,12 +14,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,700;1,700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Sora:wght@300;400;600&family=Space+Mono&display=swap" rel="stylesheet" />
     <style>#ml-boot{z-index:9999;opacity:1;background:radial-gradient(52rem 36rem at 0 8%,#5f37d73d,#0000 70%),radial-gradient(48rem 32rem at 100% 42%,#447fe72e,#0000 68%),radial-gradient(44rem 30rem at 50% 92%,#774ac926,#0000 70%),linear-gradient(160deg,#111126 0%,#0e0b1d 52%,#0b1020 100%);flex-direction:column;justify-content:center;align-items:center;gap:28px;font-family:Plus Jakarta Sans,system-ui,-apple-system,sans-serif;transition:opacity .4s cubic-bezier(.16,1,.3,1);display:flex;position:fixed;inset:0}#ml-boot[data-leaving="1"]{opacity:0;pointer-events:none}.ml-boot__ring{width:104px;height:104px;position:relative}.ml-boot__ring:before{content:"";background:conic-gradient(#5f37d700 0deg,#5f37d7e6 140deg,#447fe7 230deg,#447fe700 330deg);border-radius:50%;animation:1.15s linear infinite ml-boot-spin;position:absolute;inset:0;-webkit-mask:radial-gradient(farthest-side,#0000 calc(100% - 3px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,#0000 calc(100% - 3px),#000 calc(100% - 3px))}.ml-boot__core{background:#0b0f26b3;border-radius:50%;justify-content:center;align-items:center;display:flex;position:absolute;inset:16px;box-shadow:inset 0 0 0 1px #ffffff1a}.ml-boot__core img{object-fit:contain;width:auto;height:40px;display:block}.ml-boot__name{letter-spacing:-.01em;color:#fff;font-size:19px;font-weight:700;line-height:1}.ml-boot__tag{text-transform:uppercase;letter-spacing:.3em;color:#78a6ff;margin-top:6px;font-size:10px;font-weight:600;line-height:1}.ml-boot__text{flex-direction:column;align-items:center;display:flex}.ml-boot__rail{background:#ffffff1a;border-radius:999px;width:168px;height:3px;overflow:hidden}.ml-boot__rail span{background:linear-gradient(90deg,#5f37d7,#447fe7);border-radius:999px;width:50%;height:100%;animation:1.05s ease-in-out infinite ml-boot-slide;display:block}@keyframes ml-boot-spin{to{transform:rotate(360deg)}}@keyframes ml-boot-slide{0%{transform:translate(-110%)}to{transform:translate(230%)}}@media (min-width:768px){canvas[data-engine^="three.js"]{transform:translateX(12%) scale(.94);transform-origin:center;animation:ml-hero-object-in .65s cubic-bezier(.16,1,.3,1) both}@keyframes ml-hero-object-in{from{transform:translateX(22%) scale(.82);opacity:.35}to{transform:translateX(12%) scale(.94);opacity:1}}}@media (prefers-reduced-motion:reduce){.ml-boot__ring:before,.ml-boot__rail span{animation:none}canvas[data-engine^="three.js"]{animation:none;transform:translateX(12%) scale(.94)}}@media (max-width:767px){canvas[data-engine^="three.js"]{animation:ml-hero-object-in-mobile .65s cubic-bezier(.16,1,.3,1) both}@keyframes ml-hero-object-in-mobile{from{transform:scale(.9);opacity:.35}to{transform:scale(1);opacity:1}}}</style>
-    <script type="module" crossorigin src="/assets/index-BqLAqMtL.js?v=20261214-21"></script>
+    <script type="module" crossorigin src="/assets/index-BqLAqMtL.js?v=20261214-33"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DGiwvim8.css?v=20261214-1">
     <link rel="stylesheet" href="/assets/ml-delivery.css?v=20261214-1">
     <link rel="stylesheet" href="/assets/ml-roadmap.css?v=20261214-2">
-    <link rel="stylesheet" href="/assets/ml-rnd.css?v=20261212-5">
-    <link rel="stylesheet" href="/assets/ml-home.css?v=20261212-2">
+    <link rel="stylesheet" href="/assets/ml-rnd.css?v=20261214-2">
+    <link rel="stylesheet" href="/assets/ml-home.css?v=20261214-3">
   </head>
   <body>
     <div id="ml-boot" role="status" aria-live="polite" aria-label="Loading MindLyft AI">
@@ -33,77 +33,6 @@
       <div class="ml-boot__rail"><span></span></div>
     </div>
     <div id="root"></div>
-    <script>
-      (() => {
-        if (!/^\/departments(?:\/|$)/.test(location.pathname)) return;
-
-        const normalize = (value) => (value || "").replace(/\s+/g, " ").trim();
-        const eyebrowTitles = new Set([
-          "Division Blueprint",
-          "Explore Other Divisions",
-        ]);
-        const titles = new Set([
-          "Research Scope, Outputs & Standards",
-          "Specialized Focus Tracks",
-          "Beyond The Horizon",
-          "All MindLyft R&D Labs",
-        ]);
-
-        const formatLabHeaders = () => {
-          document.querySelectorAll("[data-cms-type='text'], h2").forEach((element) => {
-            const text = normalize(element.textContent);
-            if (!eyebrowTitles.has(text) && !titles.has(text)) return;
-            element.parentElement?.classList.add("ml-lab-section-header");
-          });
-
-          document.querySelectorAll("h2").forEach((element) => {
-            if (normalize(element.textContent) !== "Specialized Focus Tracks") return;
-            element.parentElement?.classList.add("ml-focus-header");
-            const row = element.closest("div")?.parentElement;
-            row?.classList.add("ml-focus-header-row");
-          });
-
-          const blueprint = [...document.querySelectorAll("h2")].find(
-            (element) => normalize(element.textContent) === "Research Scope, Outputs & Standards"
-          );
-          blueprint?.parentElement?.classList.add("ml-lab-blueprint-header");
-
-          const otherLabs = [...document.querySelectorAll("h2")].find(
-            (element) => normalize(element.textContent) === "All MindLyft R&D Labs"
-          );
-          otherLabs?.parentElement?.classList.add("ml-lab-other-header");
-
-          const beyond = [...document.querySelectorAll("h2")].find(
-            (element) => normalize(element.textContent) === "Beyond The Horizon"
-          );
-          beyond?.closest("section")?.classList.add("ml-lab-beyond-section");
-
-          document.querySelectorAll("button").forEach((button) => {
-            if (normalize(button.textContent).includes("Back to R&D Overview")) {
-              button.remove();
-            }
-          });
-        };
-
-        formatLabHeaders();
-        new MutationObserver(formatLabHeaders).observe(document.documentElement, {
-          childList: true,
-          subtree: true,
-        });
-      })();
-    </script>
-    <script>
-      (() => {
-        const cleanVrText = () => {
-          if (!/^\/departments\/vr-spatial-computing(?:\/|$)/.test(location.pathname)) return;
-          document.querySelectorAll("[data-cms-type='text']").forEach((element) => {
-            if (element.textContent.trim() === "Immersive Simulation & Live Sync") element.remove();
-          });
-        };
-        cleanVrText();
-        new MutationObserver(cleanVrText).observe(document.documentElement, { childList: true, subtree: true });
-      })();
-    </script>
   </body>
 </html>
 

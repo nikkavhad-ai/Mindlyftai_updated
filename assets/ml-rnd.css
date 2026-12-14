@@ -410,3 +410,27 @@ button:has(.ml-vr-track-image){
 .ml-more-arrow{transition:transform .25s ease}
 .ml-more-btn:hover .ml-more-arrow{transform:translateX(4px)}
 @media (prefers-reduced-motion:reduce){.ml-more-btn,.ml-more-arrow{transition:none}.ml-more-btn:hover{transform:none}.ml-more-btn:hover .ml-more-arrow{transform:none}}
+
+/* Lab pages - centered highlighted headers, mobile hero, horizon card */
+.mllab-head{text-align:center;max-width:52rem;margin:0 auto 36px}
+@media (min-width:1024px){.mllab-head{margin-bottom:44px}}
+.mllab-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;margin-bottom:16px;border:1px solid rgba(139,124,199,.4);border-radius:999px;background:rgba(139,124,199,.1);font-size:11px;font-weight:700;letter-spacing:.18em;line-height:1.4;text-transform:uppercase;color:#C9C2E3;box-shadow:0 0 26px -8px rgba(139,124,199,.6)}
+.mllab-dot{flex:none;width:6px;height:6px;border-radius:999px;background:#8B7CC7;box-shadow:0 0 0 4px rgba(139,124,199,.2)}
+.mllab-title{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:26px;line-height:1.15;letter-spacing:-.03em;color:#fff;text-transform:uppercase;text-wrap:balance}
+@media (min-width:640px){.mllab-title{font-size:34px}}
+.mllab-title--normal{text-transform:none}
+.mllab-grad{background:linear-gradient(90deg,#C9C2E3,#8B7CC7 45%,#447FE7);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.mllab-cta{display:inline-flex;align-items:center;gap:6px;margin-top:18px;padding:9px 16px;border-radius:999px;border:1px solid rgba(139,124,199,.45);background:rgba(42,30,77,.6);font-size:12px;font-weight:600;color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.mllab-cta:hover{background:rgba(90,59,140,.55);border-color:#C9C2E3}
+.mllab-hz{height:auto!important;aspect-ratio:4/3}
+@media (min-width:640px){.mllab-hz{aspect-ratio:16/9}}
+@media (min-width:1024px){.mllab-hz{max-width:980px;margin-left:auto;margin-right:auto}}
+.mllab-hz-move{position:absolute;inset:-6%;z-index:10}
+.mllab-hz-frame{position:relative;width:100%;height:100%;overflow:hidden}
+.mllab-hz-frame img{width:100%!important;height:100%!important;object-fit:cover!important}
+@media (max-width:639px){
+  .mllab-hero-copy{text-align:center}
+  .mllab-kicker{justify-content:center;text-align:center;line-height:1.5}
+  .mllab-hero-btns{flex-direction:column;align-items:stretch;gap:12px}
+  .mllab-hero-btns>button{width:100%;justify-content:center;white-space:nowrap}
+}
