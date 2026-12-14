@@ -9,8 +9,8 @@
 <style>
 :root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
-body{margin:0;height:100%;background:#03040D;color:#f2f6fb;font-family:Sora,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%;overflow-x:hidden;max-width:100%}
+body{margin:0;height:100%;overflow-x:hidden;max-width:100%;background:#03040D;color:#f2f6fb;font-family:Sora,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .hero{position:relative;height:100%;min-height:560px;overflow:hidden;background:#03040D}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .copy{position:absolute;z-index:3;left:0;top:0;bottom:0;width:52%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;padding:calc(108px + env(safe-area-inset-top,0px)) 20px 30px clamp(24px,6vw,96px);pointer-events:none}
@@ -39,7 +39,6 @@ h1{background:linear-gradient(180deg,#fff 35%,#C9C2E3);-webkit-background-clip:t
 .steps button[aria-current=true] .bar{animation:fill 6s linear forwards}
 .still .steps button[aria-current=true] .bar{animation:none;width:100%}
 @keyframes fill{to{width:100%}}
-@media(max-aspect-ratio:11/10){.feat li:nth-child(n+6){display:none}.feat{align-self:center;max-width:min(92vw,46ch);text-align:left}.copy{left:0;right:0;width:auto;bottom:auto;align-items:center;justify-content:flex-start;text-align:center;padding:calc(90px + env(safe-area-inset-top,0px)) 20px 0}.hw{justify-content:center}h1{font-size:clamp(26px,6vw,40px)}.actions{width:100%;max-width:100%;flex-wrap:wrap;justify-content:center}.actions a{padding:12px 16px;font-size:13px}.steps{left:50%;transform:translateX(-50%);width:min(560px,90vw)}}
 .feat{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px;max-width:46ch;text-align:left;color:#C9C2E3;font-size:clamp(13px,1.05vw,15px);line-height:1.35}
 .feat li{display:flex;gap:12px;align-items:flex-start;opacity:0;transform:translateY(8px);transition:opacity .35s ease,transform .35s ease}
 .feat li::before{content:"";flex:none;width:6px;height:6px;margin-top:.55em;border-radius:50%;background:#447FE7;box-shadow:0 0 10px rgba(68,127,231,.9)}
@@ -52,6 +51,7 @@ h1{background:linear-gradient(180deg,#fff 35%,#C9C2E3);-webkit-background-clip:t
 .action-secondary{background:rgba(14,20,40,.86);border:1px solid #293148;color:#fff}
 .action-secondary:hover{background:#15203D;border-color:#447FE7;transform:translateY(-1px)}
 .actions a:focus-visible{outline:2px solid #447FE7;outline-offset:3px}
+@media(max-aspect-ratio:11/10){.feat li:nth-child(n+6){display:none}.copy{left:0;right:0;width:auto;bottom:auto;align-items:flex-start;justify-content:flex-start;text-align:left;padding:calc(78px + env(safe-area-inset-top,0px)) 20px 14px clamp(20px,5vw,32px);background:linear-gradient(180deg,rgba(3,4,13,.88) 0%,rgba(3,4,13,.65) 82%,rgba(3,4,13,0) 100%)}.eye{margin-bottom:8px;font-size:11px;letter-spacing:.2em}.hw{justify-content:flex-start}h1{font-size:clamp(24px,6.2vw,38px);line-height:1.1}.sub{margin-top:8px;font-size:13.5px;line-height:1.45;max-width:44ch}.feat{align-self:flex-start;max-width:min(100%,46ch);margin-top:12px;gap:6px;font-size:13px;line-height:1.35;text-align:left}.actions{width:100%;max-width:100%;flex-wrap:wrap;justify-content:flex-start;gap:8px;margin-top:14px}.actions a{padding:10px 11px;font-size:11.5px;gap:6px}.actions svg{width:13px;height:13px}.steps{left:clamp(20px,5vw,32px);transform:none;width:min(520px,calc(100vw - 40px))}}
 </style>
 </head>
 <body>
@@ -193,7 +193,7 @@ function size(){PR=PR0*qf;U.uPx.value=PR;const w=Math.max(2,Math.round(cv.client
   rS.setSize(w,h);rA.setSize(w>>1,h>>1);rB.setSize(w>>1,h>>1);rC.setSize(w>>2,h>>2);rD.setSize(w>>2,h>>2);comp.uniforms.uR.value.set(w,h);C.aspect=w/h;C.updateProjectionMatrix()}
 addEventListener('resize',size);size();
 
-const clk=new THREE.Clock(),tv=new THREE.Vector3(),t1=new THREE.Color(),t2=new THREE.Color();
+const clk=new THREE.Clock(),tv=new THREE.Vector3(),t1=new THREE.Color(),t2=new THREE.Color(),copyEl=document.querySelector('.copy');
 function frame(){
   const raw=clk.getDelta(),dt=Math.min(raw,.05);fc++;if(fc>120){avg+=(raw-avg)*.05;if(avg>.024&&qf>.6&&T-lq>2){qf=Math.max(.6,qf-.15);lq=T;size();avg=.016}}T+=dt*(still?.15:1);P=Math.min(1,P+dt/1.2);U.uP.value=P;U.uT.value=T;
   W*=Math.exp(-dt*1.1);U.uW.value=W;warp.visible=W>.02;
@@ -201,9 +201,11 @@ function frame(){
   swc+=(pr.sw-swc)*k;U.uA.value+=dt*swc*(still?.15:1);
   pts.rotation.x+=(pr.rx-pts.rotation.x)*k;
   if(pr.y)pts.rotation.y+=(Math.sin(T*.5)*.3-pts.rotation.y)*(1-Math.exp(-dt*2));else pts.rotation.y+=pr.spin*dt*(still?.15:1);
-  const wide=C.aspect>=1.1,tx=wide?2.7*C.aspect:pr.p[0]/nar,ty=wide?-.2:pr.p[1],ts=(wide?Math.min(.9,.47*C.aspect):1)*pr.sc;pts.position.lerp(tv.set(tx,ty,pr.p[2]),k);pts.scale.setScalar(pts.scale.x+(ts-pts.scale.x)*k);
+  const wide=C.aspect>=1.1,camZ=13*nar;let tx=2.7*C.aspect,ty=-.2,ts=Math.min(.9,.47*C.aspect)*pr.sc;
+  if(!wide){const heroH=Math.max(1,cv.clientHeight),copyBot=copyEl?copyEl.getBoundingClientRect().bottom:heroH*.5,topY=copyBot+14,botY=heroH-10,availPx=Math.max(140,botY-topY),centerPx=(topY+botY)*.5,halfH=camZ*.41421356,ndcY=1-2*(centerPx/heroH),availWorldH=(availPx/heroH)*(2*halfH);tx=0;ty=ndcY*halfH;ts=Math.min(.72,(availWorldH*.84)/9.6)*pr.sc}
+  if(!pts._init){pts.position.set(tx,ty,pr.p[2]);pts.scale.setScalar(ts);pts._init=true}else{pts.position.lerp(tv.set(tx,ty,pr.p[2]),k);pts.scale.setScalar(pts.scale.x+(ts-pts.scale.x)*k)}
   U.c1.value.lerp(t1.set(pr.c[0]),k);U.c2.value.lerp(t2.set(pr.c[1]),k);U.uK.value+=(pr.K-U.uK.value)*k;
-  C.position.x+=(mx*1.4+Math.sin(T*.17)*.5-C.position.x)*k;C.position.y+=(1-my*1.1+Math.sin(T*.25)*.2-C.position.y)*k;C.position.z=13*nar;C.lookAt(0,0,0);
+  C.position.x+=(mx*(wide?1.4:.4)+Math.sin(T*.17)*(wide?.5:.2)-C.position.x)*k;C.position.y+=((wide?1-my*1.1:-my*.25)+Math.sin(T*.25)*(wide?.2:.08)-C.position.y)*k;C.position.z=camZ;C.lookAt(0,0,0);
   R.setRenderTarget(rS);R.render(S,C);
   run(blur,rS.texture,1.4/(WW>>1),0,.55,rA);run(blur,rA.texture,0,1.4/(WH>>1),0,rB);
   run(blur,rB.texture,2.2/(WW>>2),0,0,rC);run(blur,rC.texture,0,2.2/(WH>>2),0,rD);
