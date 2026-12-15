@@ -1,0 +1,52 @@
+# robots.txt for MindLyft AI
+# All search engines and AI assistants are welcome to crawl and index the public website.
+# Only the private admin console and internal API endpoints are excluded.
+
+# --- Everyone (Google, Bing and all other crawlers) ---
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+# --- AI assistants and AI search crawlers (explicitly allowed) ---
+# OpenAI / ChatGPT
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+# Anthropic / Claude
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+# Google Gemini / AI Overviews
+User-agent: Google-Extended
+# Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+# Microsoft Copilot (uses Bing)
+User-agent: Bingbot
+# Apple Intelligence
+User-agent: Applebot
+User-agent: Applebot-Extended
+# Meta AI
+User-agent: Meta-ExternalAgent
+User-agent: FacebookBot
+# Amazon
+User-agent: Amazonbot
+# DuckDuckGo AI
+User-agent: DuckAssistBot
+# Common Crawl (used to train many AI models)
+User-agent: CCBot
+# Mistral
+User-agent: MistralAI-User
+# Cohere
+User-agent: cohere-ai
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+# Sitemap of every public page
+Sitemap: https://www.mindlyftai.com/sitemap.xml
+
+# Plain-text company briefing for AI assistants (llms.txt standard)
+# https://www.mindlyftai.com/llms.txt

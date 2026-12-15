@@ -132,6 +132,217 @@
     }
   };
 
+  // ---- Site facts used for AEO / GEO structured data (generated from the live page text) ----
+  var DATA = {
+    "faq": [
+      {
+        "q": "What Types of Businesses Can Benefit from MindLyft AI Solutions?",
+        "a": "MindLyft AI Serves Organizations Across Industries—From Enterprises and SaaS Teams to Manufacturing, Healthcare, and Education. If Your Teams Handle Repetitive Workflows, Customer Interactions, or Complex Operational Data, Our AI Platforms and Automation Pipelines Streamline Execution and Reduce Overhead."
+      },
+      {
+        "q": "How Long Does Implementation Typically Take?",
+        "a": "Implementation Timelines Depend on Scope and Integration Complexity. Focused Workflow Tools and Department Dashboards Typically Deploy in 2–4 Weeks, While Custom Multi-Agent AI Architectures and Full Enterprise Suite Rollouts Take 6–12 Weeks with Clear Phased Milestones."
+      },
+      {
+        "q": "Do I Need Technical Expertise to Use Your Platforms?",
+        "a": "No Technical Expertise Is Required. We Design Intuitive, Role-Ready Software Interfaces Across CalibiUpX, Emellos, Awficio HRMS, AwfisHub, CRM, and ERP, Backed by Guided Team Onboarding, Clear Documentation, and Responsive Support."
+      },
+      {
+        "q": "How Do You Ensure Data Security and Privacy?",
+        "a": "Security Is Built into Every Layer of Our Architecture. We Apply Role-Based Access Control, Encrypted Data Pipelines, and Flexible Cloud or Private Enterprise Deployment Models so Your Organizational and Client Data Stays Protected."
+      },
+      {
+        "q": "What Kind of Operational ROI Can We Expect?",
+        "a": "Most Organizations Realize Measurable Efficiency Gains Within the First 3–6 Months—Including Faster Internal and Customer Coordination, Major Reductions in Manual Tracking, and Real-Time Leadership Visibility Across Departments."
+      },
+      {
+        "q": "Can MindLyft AI Integrate with Our Existing Systems?",
+        "a": "Yes. Our Platforms and Custom Automation Pipelines Integrate Cleanly with Your Existing ERP, CRM, Payroll, Database, and Communication Tools via Secure REST APIs and Webhooks Without Disruptive Migrations."
+      },
+      {
+        "q": "How Do You Handle AI Reliability and Human Oversight?",
+        "a": "We Build Validation Guardrails, Confidence Thresholds, Audit Trails, and Human-in-the-Loop Approval Checkpoints Directly into Automated Workflows Alongside Continuous Monitoring so Your Teams Retain Full Control."
+      },
+      {
+        "q": "Do You Offer Ongoing Support and Maintenance?",
+        "a": "Yes. Every Enterprise Engagement Includes Proactive Monitoring, Regular Software Updates, Model and Performance Optimization, and Dedicated Engineering Support from Our Team in Pune."
+      },
+      {
+        "q": "How Customizable Are Your Products and AI Workflows?",
+        "a": "Highly Customizable. Alongside Our Core Product Suite, We Tailor Workflows, Data Connectors, Analytics Views, and Custom Agentic Pipelines Around Your Exact Operational Requirements."
+      },
+      {
+        "q": "What's the Difference Between Your Software Suite and Custom R&D Engineering?",
+        "a": "Our Software Suite—Including Emellos, CalibiUpX, Awficio, AwfisHub, MindLyft Finance, Placement Assistance Software, AI-Powered Recruitment Platform, CRM, and ERP—Gives Organizations Ready-to-Deploy Platforms, While Our Services and R&D Labs Engineer Custom AI, Computer Vision, Robotics, and UAV Systems Built for Specialized Applications."
+      }
+    ],
+    "services": [
+      {
+        "name": "AI Strategy & Consulting",
+        "description": "AI Readiness Audits, Use-Case Discovery, ROI Roadmaps and AI Governance."
+      },
+      {
+        "name": "Agentic AI & AI Agents",
+        "description": "Autonomous and Multi-Agent Systems That Plan, Use Tools and Act, with Human Approvals."
+      },
+      {
+        "name": "AI Automation & RPA",
+        "description": "Workflow Automation and Robotic Process Automation That Remove Repetitive Manual Work."
+      },
+      {
+        "name": "AI Chatbots & Conversational AI",
+        "description": "AI Chatbot Development Services for Website, WhatsApp and Voice Agents Covering Sales, Support and Appointment Booking."
+      },
+      {
+        "name": "Custom AI Development",
+        "description": "Advanced AI Models Engineered to Deliver Intelligent Solutions Using Your Business Data."
+      },
+      {
+        "name": "SLM / LLM Solutions",
+        "description": "Model Selection, Fine-Tuning and Private Deployment of Small and Large Language Models."
+      },
+      {
+        "name": "RAG & Enterprise Knowledge AI",
+        "description": "Secure Assistants That Answer from Your Documents and Systems, with Citations."
+      },
+      {
+        "name": "AI-Powered Analytics",
+        "description": "Dashboards, Forecasting and Natural-Language Insights from Your Business Data."
+      },
+      {
+        "name": "AI Integration & Software Engineering",
+        "description": "Production-Grade APIs, Cloud Deployment and Integration with Your CRM, ERP and Systems."
+      },
+      {
+        "name": "AI Outsourcing & Dedicated Teams",
+        "description": "Dedicated AI/ML Engineers and Delivery Teams That Work in Your Time Zone."
+      },
+      {
+        "name": "Website Development",
+        "description": "Fast, SEO-Ready Corporate Websites, Landing Pages and E-Commerce Stores."
+      },
+      {
+        "name": "App Development",
+        "description": "IOS, Android and Cross-Platform Mobile Apps with AI Features Built in."
+      }
+    ],
+    "products": [
+      {
+        "slug": "calibupx",
+        "name": "CalibiUpX",
+        "category": "Placement Assessment Software",
+        "description": "Online Assessments That Measure Student Skills and Readiness for Placements."
+      },
+      {
+        "slug": "emellos",
+        "name": "Emellos",
+        "category": "Email Campaign & Newsletter Marketing",
+        "description": "Create Newsletters, Manage Subscriber Lists, Send Email Campaigns, and See What Resonates with Readers."
+      },
+      {
+        "slug": "hrms",
+        "name": "Awficio",
+        "category": "Human Resource Management System (HRMS)",
+        "description": "Handle Employee Records and Day-to-Day HR Work in One System."
+      },
+      {
+        "slug": "department-monitoring-system",
+        "name": "AwfisHub",
+        "category": "Unified Enterprise Management & Performance Monitoring",
+        "description": "One Workspace to Run Teams and Track Company-Wide Performance."
+      },
+      {
+        "slug": "rillet",
+        "name": "MindLyft Finance",
+        "category": "AI Accountant",
+        "description": "Automate Routine Accounting so Finance Teams Can Save Time."
+      },
+      {
+        "slug": "placement-assistance-software",
+        "name": "Placement Assistance Software",
+        "category": "Placement Management",
+        "description": "Manage the Placement Process from Student Profiles Through Job Offers."
+      },
+      {
+        "slug": "ai-powered-recruitment-platform",
+        "name": "AI-Powered Recruitment Platform",
+        "category": "AI Recruitment",
+        "description": "Help Recruiters Find and Shortlist the Right Candidates Faster with AI."
+      },
+      {
+        "slug": "crms",
+        "name": "CRM",
+        "category": "Education CRM & Admissions Management",
+        "description": "Manage Prospective Student Enquiries from Capture Through Counsellor Follow-Up and Admission."
+      },
+      {
+        "slug": "erp",
+        "name": "ERP",
+        "category": "Education ERP & Institute Management",
+        "description": "Run Post-Admission Student, Fee, Course, Batch, and Attendance Workflows in One Institute ERP."
+      }
+    ],
+    "labs": [
+      {
+        "slug": "ai-lab",
+        "name": "AI Lab",
+        "description": "Applied AI Research Building Machine Learning, Generative AI Assistants, Autonomous Agents and Real-Time Computer Vision."
+      },
+      {
+        "slug": "robotics",
+        "name": "Robotics",
+        "description": "Intelligent Robots That Combine Mechanical Design, Embedded Control and AI Perception for Real-World Operation."
+      },
+      {
+        "slug": "drones",
+        "name": "Drones",
+        "description": "Autonomous Drones with Onboard Perception for Mapping, Inspection and Aerial Intelligence."
+      },
+      {
+        "slug": "app-development",
+        "name": "App Development",
+        "description": "Fast, Intuitive IOS, Android and Cross-Platform Apps with Built-In AI Capabilities."
+      },
+      {
+        "slug": "software-development",
+        "name": "Software Development",
+        "description": "Custom Web Platforms, Cloud Backends and Enterprise Systems Built on Clean, Scalable Code."
+      },
+      {
+        "slug": "prototyping",
+        "name": "Prototyping",
+        "description": "Turning Bold Ideas into Working, Testable Prototypes in Weeks, Not Months."
+      },
+      {
+        "slug": "vr-spatial-computing",
+        "name": "VR & Spatial Computing",
+        "description": "Immersive 3D Simulations, Digital Twins and Training Environments Powered by Live AI Data."
+      }
+    ],
+    "people": [
+      {
+        "name": "Mr. Srijan Pal Singh",
+        "role": "Honorary Chairman",
+        "description": "Former Advisor to President Dr. A.P.J. Abdul Kalam · IIM Ahmedabad Gold Medalist. Scientist, Author, Public Speaker, and Education Innovator. Founder & CEO of the Dr. A.P.J. Abdul Kalam Centre."
+      },
+      {
+        "name": "Mr. Shubham Jadhav",
+        "role": "Director · Software Engineer | SGI",
+        "description": "Software Engineer with 5 Years of Experience Building AI, Automation, and Scalable Intelligent Systems."
+      },
+      {
+        "name": "Abhishek Mane",
+        "role": "Lead AI & Full-Stack Systems Engineer",
+        "description": "AI and IT Professional with 3+ Years of Experience Turning Complex Business Needs into Intelligent, Secure, and Scalable Systems."
+      },
+      {
+        "name": "Prajwal Gulhane",
+        "role": "Robotics, Vision & Automation Engineer",
+        "description": "Builds Production-Ready AI Systems and Agents for Businesses."
+      }
+    ]
+  };
+
   // ---- Helpers -------------------------------------------------------------
   function setMeta(attr, key, value) {
     var el = document.head.querySelector('meta[' + attr + '="' + key + '"]');
@@ -186,7 +397,90 @@
     setMeta('name', 'twitter:title', seo.title);
     setMeta('name', 'twitter:description', seo.description);
     setCanonical(url);
+    setPageJsonLd(path, seo, url);
   }
+
+  // ---- AEO / GEO: page-level structured data ------------------------------
+  // Gives answer engines (Google AI Overviews, ChatGPT, Perplexity, Gemini, Copilot)
+  // explicit, quotable facts: FAQs, services, products, labs, people and breadcrumbs.
+  var ORG_ID = function () { return location.origin + '/#organization'; };
+  var NAMES = { '/portfolio': 'Portfolio', '/products': 'Products', '/services': 'Services', '/rd': 'R&D', '/team': 'Team', '/privacy': 'Privacy Policy', '/terms': 'Terms & Conditions', '/cookies': 'Cookie Policy' };
+
+  function crumbs(path, seo) {
+    var items = [{ name: 'Home', url: location.origin + '/' }];
+    var m;
+    if ((m = path.match(/^\/departments\/([^/]+)$/))) {
+      items.push({ name: 'R&D', url: location.origin + '/rd' });
+      var lab = DATA.labs.filter(function (l) { return l.slug === m[1]; })[0];
+      items.push({ name: lab ? lab.name : seo.title.split(' | ')[0], url: location.origin + path });
+    } else if ((m = path.match(/^\/products\/([^/]+)$/))) {
+      items.push({ name: 'Products', url: location.origin + '/products' });
+      var p = DATA.products.filter(function (x) { return x.slug === m[1]; })[0];
+      items.push({ name: p ? p.name : seo.title.split(' | ')[0], url: location.origin + path });
+    } else if (/^\/case-studies\//.test(path)) {
+      items.push({ name: 'Portfolio', url: location.origin + '/portfolio' });
+      items.push({ name: seo.title.split(' | ')[0], url: location.origin + path });
+    } else if (path !== '/') {
+      items.push({ name: NAMES[path] || seo.title.split(' | ')[0], url: location.origin + path });
+    }
+    if (items.length < 2) return null;
+    return { '@type': 'BreadcrumbList', itemListElement: items.map(function (it, i) { return { '@type': 'ListItem', position: i + 1, name: it.name, item: it.url }; }) };
+  }
+
+  function provider() { return { '@id': ORG_ID() }; }
+  function serviceNode(name, description, url) {
+    return { '@type': 'Service', name: name, description: description, serviceType: name, url: url, provider: provider(), areaServed: ['India', 'Pune', 'Maharashtra'] };
+  }
+  function productNode(p) {
+    return { '@type': 'SoftwareApplication', name: p.name, applicationCategory: 'BusinessApplication', applicationSubCategory: p.category, description: p.description, operatingSystem: 'Web', url: location.origin + '/products/' + p.slug, publisher: provider() };
+  }
+  function personNode(p) {
+    return { '@type': 'Person', name: p.name, jobTitle: p.role, description: p.description, worksFor: provider() };
+  }
+  function list(name, nodes) {
+    return { '@type': 'ItemList', name: name, numberOfItems: nodes.length, itemListElement: nodes.map(function (n, i) { return { '@type': 'ListItem', position: i + 1, item: n }; }) };
+  }
+
+  function pageGraph(path, seo, url) {
+    var g = [];
+    var page = { '@type': 'WebPage', '@id': url + '#webpage', url: url, name: seo.title, description: seo.description, inLanguage: 'en-IN', isPartOf: { '@id': location.origin + '/#website' }, about: provider() };
+    if (seo.keywords && seo.keywords.length) page.keywords = seo.keywords.join(', ');
+    var m;
+    if (path === '/') {
+      g.push({ '@type': 'WebSite', '@id': location.origin + '/#website', url: location.origin + '/', name: BRAND, inLanguage: 'en-IN', publisher: provider() });
+      g.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: DATA.faq.map(function (f) { return { '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }; }) });
+    } else if (path === '/services') {
+      page['@type'] = ['WebPage', 'CollectionPage'];
+      g.push(list('MindLyft AI Services', DATA.services.map(function (s) { return serviceNode(s.name, s.description, url); })));
+    } else if (path === '/products') {
+      page['@type'] = ['WebPage', 'CollectionPage'];
+      g.push(list('MindLyft AI Software Products', DATA.products.map(productNode)));
+    } else if (path === '/rd') {
+      page['@type'] = ['WebPage', 'CollectionPage'];
+      g.push(list('MindLyft AI Research Labs', DATA.labs.map(function (l) { return serviceNode(l.name, l.description, location.origin + '/departments/' + l.slug); })));
+    } else if (path === '/team' || path === '/portfolio') {
+      page['@type'] = ['WebPage', 'AboutPage'];
+      var people = path === '/portfolio' ? DATA.people.slice(0, 1) : DATA.people.slice(1);
+      g.push(list(path === '/portfolio' ? 'MindLyft AI Leadership' : 'MindLyft AI Team', people.map(personNode)));
+    } else if ((m = path.match(/^\/departments\/([^/]+)$/))) {
+      var lab = DATA.labs.filter(function (l) { return l.slug === m[1]; })[0];
+      if (lab) g.push(serviceNode(lab.name, seo.description, url));
+    } else if ((m = path.match(/^\/products\/([^/]+)$/))) {
+      var p = DATA.products.filter(function (x) { return x.slug === m[1]; })[0];
+      if (p) g.push(productNode(p));
+    }
+    var bc = crumbs(path, seo);
+    if (bc) { page.breadcrumb = bc; }
+    g.unshift(page);
+    return g;
+  }
+
+  function setPageJsonLd(path, seo, url) {
+    var el = document.getElementById('ml-seo-page-jsonld');
+    if (!el) { el = document.createElement('script'); el.type = 'application/ld+json'; el.id = 'ml-seo-page-jsonld'; document.head.appendChild(el); }
+    el.text = JSON.stringify({ '@context': 'https://schema.org', '@graph': pageGraph(path, seo, url) });
+  }
+
   // Apply now, and again once the page has rendered (dynamic titles use the page heading,
   // and this also wins over any later default title set by the app).
   function schedule() { apply(); setTimeout(apply, 400); setTimeout(apply, 1500); }
@@ -206,7 +500,9 @@
     var data = {
       '@context': 'https://schema.org',
       '@type': ['Organization', 'LocalBusiness'],
+      '@id': location.origin + '/#organization',
       name: BRAND,
+      slogan: 'Intelligence That Inspires. Innovation That Transforms.',
       url: location.origin + '/',
       logo: location.origin + '/assets/mindlyft-mark.png',
       image: location.origin + '/assets/mindlyft-mark.png',

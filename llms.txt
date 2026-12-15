@@ -1,0 +1,115 @@
+# MindLyft AI
+
+> MindLyft AI is an AI solutions company headquartered in Pimpri-Chinchwad, Pune, Maharashtra, India. It builds enterprise AI solutions, generative AI and AI agents, AI automation, custom software and mobile apps, and runs applied R&D labs in AI, robotics, drones, prototyping and VR. Tagline: "Intelligence That Inspires. Innovation That Transforms."
+
+Key facts:
+
+- Company: MindLyft AI (AI & IT Solution)
+- Headquarters: 2nd Floor, ABC Tiara, opposite Akurdi Railway Station Road, Pradhikaran, Nigdi, Pimpri-Chinchwad, Maharashtra 411035, India
+- Serves: businesses across India and worldwide, with on-site work in Pune, Pimpri-Chinchwad and Maharashtra
+- Contact: solutions@mindlyftai.com
+- Website: https://www.mindlyftai.com
+- LinkedIn: https://www.linkedin.com/company/mindlyft-ai
+- Scale: 100+ industries served, 50+ AI solutions delivered, 80+ global clients, 500+ learners trained
+- Education partner: strategic collaboration with C3iHub, IIT Kanpur for AI and cybersecurity training and certification
+
+## Main pages
+
+- [Home](https://www.mindlyftai.com/): AI solutions company in India: overview, vision, differentiators, client testimonials and FAQs
+- [Portfolio](https://www.mindlyftai.com/portfolio): Company profile, three core pillars (innovation, education, industry solutions), strategic collaborations, leadership and client case studies
+- [Products](https://www.mindlyftai.com/products): Nine AI-powered business software products with a 10-day free trial
+- [Services](https://www.mindlyftai.com/services): Twelve AI development, consulting, automation and software services
+- [R&D](https://www.mindlyftai.com/rd): MindLyftAI Lab: seven research and engineering divisions
+- [Team](https://www.mindlyftai.com/team): Leadership and engineering team in Pune
+
+## Services
+
+- AI Strategy & Consulting: AI Readiness Audits, Use-Case Discovery, ROI Roadmaps and AI Governance.
+- Agentic AI & AI Agents: Autonomous and Multi-Agent Systems That Plan, Use Tools and Act, with Human Approvals.
+- AI Automation & RPA: Workflow Automation and Robotic Process Automation That Remove Repetitive Manual Work.
+- AI Chatbots & Conversational AI: AI Chatbot Development Services for Website, WhatsApp and Voice Agents Covering Sales, Support and Appointment Booking.
+- Custom AI Development: Advanced AI Models Engineered to Deliver Intelligent Solutions Using Your Business Data.
+- SLM / LLM Solutions: Model Selection, Fine-Tuning and Private Deployment of Small and Large Language Models.
+- RAG & Enterprise Knowledge AI: Secure Assistants That Answer from Your Documents and Systems, with Citations.
+- AI-Powered Analytics: Dashboards, Forecasting and Natural-Language Insights from Your Business Data.
+- AI Integration & Software Engineering: Production-Grade APIs, Cloud Deployment and Integration with Your CRM, ERP and Systems.
+- AI Outsourcing & Dedicated Teams: Dedicated AI/ML Engineers and Delivery Teams That Work in Your Time Zone.
+- Website Development: Fast, SEO-Ready Corporate Websites, Landing Pages and E-Commerce Stores.
+- App Development: IOS, Android and Cross-Platform Mobile Apps with AI Features Built in.
+
+## Software products
+
+- [CalibiUpX](https://www.mindlyftai.com/products/calibupx) (Placement Assessment Software): Online Assessments That Measure Student Skills and Readiness for Placements.
+- [Emellos](https://www.mindlyftai.com/products/emellos) (Email Campaign & Newsletter Marketing): Create Newsletters, Manage Subscriber Lists, Send Email Campaigns, and See What Resonates with Readers.
+- [Awficio](https://www.mindlyftai.com/products/hrms) (Human Resource Management System (HRMS)): Handle Employee Records and Day-to-Day HR Work in One System.
+- [AwfisHub](https://www.mindlyftai.com/products/department-monitoring-system) (Unified Enterprise Management & Performance Monitoring): One Workspace to Run Teams and Track Company-Wide Performance.
+- [MindLyft Finance](https://www.mindlyftai.com/products/rillet) (AI Accountant): Automate Routine Accounting so Finance Teams Can Save Time.
+- [Placement Assistance Software](https://www.mindlyftai.com/products/placement-assistance-software) (Placement Management): Manage the Placement Process from Student Profiles Through Job Offers.
+- [AI-Powered Recruitment Platform](https://www.mindlyftai.com/products/ai-powered-recruitment-platform) (AI Recruitment): Help Recruiters Find and Shortlist the Right Candidates Faster with AI.
+- [CRM](https://www.mindlyftai.com/products/crms) (Education CRM & Admissions Management): Manage Prospective Student Enquiries from Capture Through Counsellor Follow-Up and Admission.
+- [ERP](https://www.mindlyftai.com/products/erp) (Education ERP & Institute Management): Run Post-Admission Student, Fee, Course, Batch, and Attendance Workflows in One Institute ERP.
+
+## Research labs (MindLyftAI Lab)
+
+- [AI Lab](https://www.mindlyftai.com/departments/ai-lab): Applied AI Research Building Machine Learning, Generative AI Assistants, Autonomous Agents and Real-Time Computer Vision.
+- [Robotics](https://www.mindlyftai.com/departments/robotics): Intelligent Robots That Combine Mechanical Design, Embedded Control and AI Perception for Real-World Operation.
+- [Drones](https://www.mindlyftai.com/departments/drones): Autonomous Drones with Onboard Perception for Mapping, Inspection and Aerial Intelligence.
+- [App Development](https://www.mindlyftai.com/departments/app-development): Fast, Intuitive IOS, Android and Cross-Platform Apps with Built-In AI Capabilities.
+- [Software Development](https://www.mindlyftai.com/departments/software-development): Custom Web Platforms, Cloud Backends and Enterprise Systems Built on Clean, Scalable Code.
+- [Prototyping](https://www.mindlyftai.com/departments/prototyping): Turning Bold Ideas into Working, Testable Prototypes in Weeks, Not Months.
+- [VR & Spatial Computing](https://www.mindlyftai.com/departments/vr-spatial-computing): Immersive 3D Simulations, Digital Twins and Training Environments Powered by Live AI Data.
+
+## Leadership
+
+- Mr. Srijan Pal Singh, Honorary Chairman: Former Advisor to President Dr. A.P.J. Abdul Kalam, IIM Ahmedabad Gold Medalist; scientist, author, public speaker and education innovator; Founder & CEO of the Dr. A.P.J. Abdul Kalam Centre.
+- Mr. Shubham Jadhav, Director, Software Engineer | SGI: Software Engineer with 5 Years of Experience Building AI, Automation, and Scalable Intelligent Systems.
+- Abhishek Mane, Lead AI & Full-Stack Systems Engineer: AI and IT Professional with 3+ Years of Experience Turning Complex Business Needs into Intelligent, Secure, and Scalable Systems.
+- Prajwal Gulhane, Robotics, Vision & Automation Engineer: Builds Production-Ready AI Systems and Agents for Businesses.
+
+## Frequently asked questions
+
+### What Types of Businesses Can Benefit from MindLyft AI Solutions?
+
+MindLyft AI Serves Organizations Across Industries - From Enterprises and SaaS Teams to Manufacturing, Healthcare, and Education. If Your Teams Handle Repetitive Workflows, Customer Interactions, or Complex Operational Data, Our AI Platforms and Automation Pipelines Streamline Execution and Reduce Overhead.
+
+### How Long Does Implementation Typically Take?
+
+Implementation Timelines Depend on Scope and Integration Complexity. Focused Workflow Tools and Department Dashboards Typically Deploy in 2–4 Weeks, While Custom Multi-Agent AI Architectures and Full Enterprise Suite Rollouts Take 6–12 Weeks with Clear Phased Milestones.
+
+### Do I Need Technical Expertise to Use Your Platforms?
+
+No Technical Expertise Is Required. We Design Intuitive, Role-Ready Software Interfaces Across CalibiUpX, Emellos, Awficio HRMS, AwfisHub, CRM, and ERP, Backed by Guided Team Onboarding, Clear Documentation, and Responsive Support.
+
+### How Do You Ensure Data Security and Privacy?
+
+Security Is Built into Every Layer of Our Architecture. We Apply Role-Based Access Control, Encrypted Data Pipelines, and Flexible Cloud or Private Enterprise Deployment Models so Your Organizational and Client Data Stays Protected.
+
+### What Kind of Operational ROI Can We Expect?
+
+Most Organizations Realize Measurable Efficiency Gains Within the First 3–6 Months - Including Faster Internal and Customer Coordination, Major Reductions in Manual Tracking, and Real-Time Leadership Visibility Across Departments.
+
+### Can MindLyft AI Integrate with Our Existing Systems?
+
+Yes. Our Platforms and Custom Automation Pipelines Integrate Cleanly with Your Existing ERP, CRM, Payroll, Database, and Communication Tools via Secure REST APIs and Webhooks Without Disruptive Migrations.
+
+### How Do You Handle AI Reliability and Human Oversight?
+
+We Build Validation Guardrails, Confidence Thresholds, Audit Trails, and Human-in-the-Loop Approval Checkpoints Directly into Automated Workflows Alongside Continuous Monitoring so Your Teams Retain Full Control.
+
+### Do You Offer Ongoing Support and Maintenance?
+
+Yes. Every Enterprise Engagement Includes Proactive Monitoring, Regular Software Updates, Model and Performance Optimization, and Dedicated Engineering Support from Our Team in Pune.
+
+### How Customizable Are Your Products and AI Workflows?
+
+Highly Customizable. Alongside Our Core Product Suite, We Tailor Workflows, Data Connectors, Analytics Views, and Custom Agentic Pipelines Around Your Exact Operational Requirements.
+
+### What's the Difference Between Your Software Suite and Custom R&D Engineering?
+
+Our Software Suite - Including Emellos, CalibiUpX, Awficio, AwfisHub, MindLyft Finance, Placement Assistance Software, AI-Powered Recruitment Platform, CRM, and ERP - Gives Organizations Ready-to-Deploy Platforms, While Our Services and R&D Labs Engineer Custom AI, Computer Vision, Robotics, and UAV Systems Built for Specialized Applications.
+
+## Optional
+
+- [Privacy Policy](https://www.mindlyftai.com/privacy)
+- [Terms & Conditions](https://www.mindlyftai.com/terms)
+- [Cookie Policy](https://www.mindlyftai.com/cookies)
