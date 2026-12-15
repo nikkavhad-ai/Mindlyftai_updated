@@ -26,3 +26,11 @@
 .ml-cform .ml-f-count{margin-top:7px;font-size:12px;color:#98a0b2;white-space:nowrap}
 @keyframes mlFIn{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
 .ml-cform .ml-f-tick{animation:none}
+
+/* Team hero heading: two clean lines ("Engineering Intelligence" / "Empowering Innovation.") */
+.ml-team-title{font-size:1.7rem;line-height:1.12}
+@media (min-width:640px){.ml-team-title{font-size:2.25rem}.ml-team-title>span{white-space:nowrap}}
+@media (min-width:1024px){.ml-team-title{font-size:2.6rem}}
+
+/* Portfolio > Honorary Chairman card: show the full portrait on phones */
+@media (max-width:767.98px){.ml-highlight-card .ml-chair-photo{height:auto;min-height:0;aspect-ratio:1290/1388}}
